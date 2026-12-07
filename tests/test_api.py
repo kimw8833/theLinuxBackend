@@ -44,6 +44,7 @@ def test_ping_content_type():
         timeout=5
     )
 
+    assert response.status_code == 200
     # response.headers: För att komma åt HTTP-headern i svaret och verifiera att Content-Type är "application/json"
     assert response.headers["Content-Type"] == "application/json"
 

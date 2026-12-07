@@ -37,3 +37,27 @@
 
 Tests will initially be executed manually using curl.
 Automated tests will later be implemented using Python, pytest, and requests.
+
+## 6. Automated Test Traceability
+
+| Test ID | Automated Test | Test Type |
+|---|---|---|
+| TC-001 | test_ping_status_code | Positive |
+| TC-002 | test_ping_message | Positive |
+| TC-003 | test_ping_timestamp | Positive |
+| TC-004 | test_ping_content_type | Positive |
+| TC-005 | test_unknown_endpoint | Negative |
+| TC-006 | test_unsupported_method | Negative |
+| TC-007 | Not automated yet | Connectivity |
+
+## 7. Running Automated Tests
+
+Start the backend server:
+
+    uvicorn main:app --host 127.0.0.1 --port 3000
+
+Run the tests in a separate terminal:
+
+    python -m pytest -v
+
+The API tests communicate with the running server through real HTTP connections.

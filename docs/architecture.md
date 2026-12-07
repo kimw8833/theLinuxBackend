@@ -37,3 +37,18 @@ Client -> Uvicorn -> FastAPI -> API Router
 ## 6. Regression Testing
 
 Existing automated API tests are executed after refactoring to verify that covered system remains unchanged.
+
+## Database Layer
+
+- Database engine: MySQL
+- Database name: linuxbackenddb
+- Host: 127.0.0.1
+- Port: 3306
+- Schema: database/created_tables.sql
+- Application account: linuxbackend
+
+The database uses primary keys, unique constrains, and NOT NULL constraints to maintain data integrity.
+
+The application account follows the principles of least privilege. 
+
+The database is currently tested independently from the API server.

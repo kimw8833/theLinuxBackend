@@ -30,3 +30,14 @@ The system shall provide a selft-hosted REST API for exploring backend developme
 | TECH-001 | The backend shall be implemented in Python. |
 | TECH-002 | The system shall use FastAPI and Uvicorn. |
 | TECH-003 | The server shall listen on TCP port 3000 by default in the documented development setup. |
+
+### Database
+
+| ID | Requirement |
+|---|---|
+| REQ-008 | The system shall store user data in a MySQL database. |
+| REQ-009 | Each user shall have a unique ID. |
+| REQ-010 | Each user shall be unique. |
+| REQ-011 | A username shall not be null. |
+| REQ-012 | User data shall persist after application restart. |
+| REQ-013 | The application shall use a dedicated database acount with limited permission. |

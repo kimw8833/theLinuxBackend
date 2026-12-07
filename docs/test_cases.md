@@ -61,3 +61,20 @@ Run the tests in a separate terminal:
     python -m pytest -v
 
 The API tests communicate with the running server through real HTTP connections.
+
+## 8. Database Test Cases
+
+| Test ID | Requirement | Test Description | Expected Result |
+|---|---|---|---|
+| TC-008 | REQ-008 | Inser and retrieve a user | User data is stored and retrieved |
+| TC-009 | REQ-009 | Insert users and verify IDs | Each user has a unique ID |
+| TC-010 | REQ-010 | Insert dublicate usernames | Database rejects duplicate |
+| TC-011 | REQ-011 | Insert a NULL username | Database rejects NULL |
+| TC-012 | REQ-012 | Restart application and retrieve stored data | Data remains available |
+| TC-013 | REQ-013 | Verify application account permissions | Only required privilages are granted |
+| TC-014 | REQ-008 | Update an existing user | User data is updated |
+| TC-015 | REQ-008 | Delete an existing user | User data is removed |
+
+Database tests are initially performed manually using the MySQL command-line client. 
+
+Application persistence and integration tests will be performed after connecting API to the database.
